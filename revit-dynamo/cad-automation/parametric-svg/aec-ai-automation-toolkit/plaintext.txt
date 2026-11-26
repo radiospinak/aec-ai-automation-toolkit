@@ -1,0 +1,8 @@
+aec-ai-automation-toolkit/
+├── README.md
+├── revit-dynamo/
+│   └── batch_rename_sheets.py
+├── cad-automation/
+│   └── generate_grid_dxf.py
+└── parametric-svg/
+    └── facade_pattern_generator.py
